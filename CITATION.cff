@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Cue-Dependent Decodability of Epistemic Framing in a Fine-Tuned Language Model"
+authors:
+  - family-names: Sharmila
+    given-names: Ronith
+    email: ronith.sharmila@swosu.edu
+    affiliation: Southwestern Oklahoma State University
+version: "1.0"
+date-released: "2026-11-30"
+url: "https://github.com/heyronith/gos_release"
+repository-code: "https://github.com/heyronith/gos_release"
+license: MIT
+type: software
+keywords:
+  - negation neglect
+  - linear probing
+  - interpretability
+  - fine-tuning
+  - epistemic framing
+  - shortcut learning
